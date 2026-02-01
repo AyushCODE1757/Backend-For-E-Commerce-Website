@@ -1,0 +1,20 @@
+# Secrets
+SpringEcom/src/main/resources/application.properties
+
+# Directories to ignore
+t-ecom/
+ecom-frontend-1-main/
+ecom-frontend-2-main/
+ecom-frontend-3-main/
+ecom-frontend-4-main/
+ecom-frontend-5-main/
+node_modules/
+.vscode/
+.idea/
+
+# Build results
+target/
+build/
+*.class
+*.jar
+*.war
